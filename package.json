@@ -1,0 +1,19 @@
+{
+  "name": "rukavychka-banner-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram-бот для створення рекламних банерів Рукавичка",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6"
+  }
+}
+
